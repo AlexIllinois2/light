@@ -4,7 +4,7 @@ plugins {
 
 android {
     namespace 'app.light'
-    compileSdk 34
+    compileSdk 35
 
     defaultConfig {
         applicationId 'app.light'
@@ -17,11 +17,13 @@ android {
     buildTypes {
         release {
             minifyEnabled false
+            // 挂 debug 签名：产物名为 app-release.apk（未签名则是 app-release-unsigned.apk），可直接 adb install
+            signingConfig signingConfigs.debug
         }
     }
 
     compileOptions {
-        sourceCompatibility JavaVersion.VERSION_17
-        targetCompatibility JavaVersion.VERSION_17
+        sourceCompatibility JavaVersion.VERSION_21
+        targetCompatibility JavaVersion.VERSION_21
     }
 }
