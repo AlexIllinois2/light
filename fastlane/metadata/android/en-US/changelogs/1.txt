@@ -1,0 +1,1 @@
+Initial release: pure white fullscreen, maximum brightness, keep screen on, white splash screen.

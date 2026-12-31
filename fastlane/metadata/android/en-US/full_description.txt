@@ -1,0 +1,9 @@
+A minimal app that does one thing: shows pure white (#FFFFFF) at maximum brightness and keeps the screen on.
+
+Window brightness is locked to 1.0 regardless of the system brightness setting. The screen is immersive fullscreen with status and navigation bars hidden and system bar colors transparent so the display stays white even around cutouts. The screen never dims or locks by itself. Even the Android 12+ splash screen is transparent, so the screen turns white immediately on launch.
+
+Useful as a screen flashlight, fill light, or a lighting board when taking photos.
+
+No ads, no tracking, no network access, no special permissions.
+
+Exit with the system back or home gesture (swipe inward from the edge to reveal the navigation bar first if it is hidden).

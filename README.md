@@ -15,6 +15,15 @@ adb install -r app/build/outputs/apk/release/app-release.apk
 - 包名 `app.light`，版本 1.0，minSdk 23（Android 6.0+），targetSdk 34
 - CI 打 tag 会自动构建并发布 APK 到 GitHub Release
 
+## F-Droid
+
+本仓库已提供 F-Droid 上架元数据：根目录 `.fdroid.yml`（构建配方）、`fastlane/metadata/android/`
+（中英双语介绍、更新日志、图标与宣传图）以及 `LICENSE`（GPL-3.0-or-later）。
+
+- 收录后可在 [F-Droid](https://f-droid.org/) 客户端搜索 `light`（包名 `app.light`）安装，
+  页面入口：[f-droid.org/packages/app.light](https://f-droid.org/packages/app.light/)。
+- 可用 `fdroid build` 在仓库根目录直接从源码构建，或把本仓库提交到 F-Droid / IzzyOnDroid 等仓库。
+
 ## 打开后发生什么
 
 | 行为 | 说明 |

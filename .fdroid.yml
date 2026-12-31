@@ -1,0 +1,40 @@
+Categories:
+  - Flashlight
+License: GPL-3.0-or-later
+AuthorName: AlexIllinois2
+SourceCode: https://github.com/AlexIllinois2/light
+IssueTracker: https://github.com/AlexIllinois2/light/issues
+Summary: Pure white fullscreen at maximum brightness, screen always on
+Description: |
+  A minimal app that does one thing: shows pure white (#FFFFFF) at maximum brightness and keeps the screen on.
+
+  Window brightness is locked to 1.0 regardless of the system brightness setting. The screen is immersive fullscreen with status and navigation bars hidden and system bar colors transparent so the display stays white even around cutouts. The screen never dims or locks by itself. Even the Android 12+ splash screen is transparent, so the screen turns white immediately on launch.
+
+  Useful as a screen flashlight, fill light, or a lighting board when taking photos.
+
+  No ads, no tracking, no network access, no special permissions.
+
+  Exit with the system back or home gesture (swipe inward from the edge to reveal the navigation bar first if it is hidden).
+Builds:
+  - versionName: '1.0'
+    versionCode: 1
+    commit: e72ba90d60cc8876705c57f1574bd34f3d16bd0e
+    sudo:
+      - sdkmanager "platforms;android-35" "build-tools;35.0.0"
+    prebuild:
+      - sed -i '/signingConfig/d' app/build.gradle
+    scanignore:
+      - gradle/wrapper/gradle-wrapper.jar
+    gradle:
+      - yes
+    output: app/build/outputs/apk/release/app-release-unsigned.apk
+AutoUpdateMode: None
+UpdateCheckMode: None
+CurrentVersion: '1.0'
+CurrentVersionCode: 1
+MaintainerNotes: |
+  Metadata in this repository follows the F-Droid fastlane structure
+  (fastlane/metadata/android/<locale>/) plus this .fdroid.yml build recipe.
+  Release builds are signed with the debug key for direct installation;
+  prebuild removes signingConfig so F-Droid can sign the APK itself.
+  Update commit / versionName / versionCode when cutting a new release.
